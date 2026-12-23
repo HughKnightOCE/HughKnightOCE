@@ -2,9 +2,9 @@
 
 # Hi, I'm Hugh Knight 👋
 
-### IT Technician • Cyber Security Student • Local AI & Python Developer
+### IT Technician (School IT Manager) • Cyber Security Student • Local AI & Python Developer
 
-📍 **Ballarat, Victoria, Australia** • 🎓 **Bachelor of Cyber Security, Deakin University** • 🖥️ **Secondary Education IT Support**
+📍 **Victoria, Australia** • 🎓 **Bachelor of Cyber Security, Deakin University** • 🖥️ **Secondary Education IT Support**
 
 💻 Building practical security, networking, troubleshooting, automation, local AI and data-driven software
 
@@ -42,7 +42,7 @@
 
 ## 🚀 About Me
 
-I am a **Bachelor of Cyber Security student at Deakin University** and an **IT Technician working in secondary education** in Ballarat, Victoria. My work spans practical IT support, endpoint troubleshooting, networking, software deployment, scripting, automation, technical documentation and user assistance. I am working towards a career in **security operations, incident response or security engineering**, building on my experience supporting real users and systems.
+I am a **Bachelor of Cyber Security student at Deakin University** and an **IT Technician working in secondary education** in Victoria. My work spans practical IT support, endpoint troubleshooting, networking, software deployment, scripting, automation, technical documentation and user assistance. I am working towards a career in **security operations, incident response or security engineering**, building on my experience supporting real users and systems.
 
 Previously, I worked as a **STEM & Technology Educator at Ballarat Tech School**, helping secondary students explore programming, virtual reality, game design, digital fabrication and prototyping. That experience strengthened my ability to explain technical concepts, work with different users and communicate solutions clearly.
 
@@ -129,7 +129,7 @@ Outside work and university, I develop tools that address problems I encounter o
 
 Coursework and projects covering secure coding, computer networks, cryptography, programming, object-oriented development and cybersecurity fundamentals.
 
-### 🖥️ IT Technician — Victorian Secondary Education
+### 🖥️ Manager of IT Department / Local Technician — Victorian Secondary Education
 **August 2026 – Present**
 
 Supporting staff and students through endpoint troubleshooting, software and device support, network connectivity investigation, automation, technical documentation and day-to-day IT operations.
